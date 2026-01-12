@@ -91,10 +91,10 @@ Hospital_Management_System/
 
 ## 🙌 Author
 
-**Prasanna Kumar Reddy Dodla**  
-📧 prasannakumarreddy003@gmail.com  
-🔗 [GitHub](https://github.com/PrasannaKumar260904)  
-🔗 [LinkedIn](https://www.linkedin.com/in/prasannakumarreddy003)
+**Ravi Kumar Reddy Puthana**  
+📧 ravikumarputtana1233@gmail.com  
+🔗 [GitHub](https://github.com/RaviKumar1123)  
+🔗 [LinkedIn](https://www.linkedin.com/in/puthana-ravi-kumar-reddy-83b6642b8?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)
 
 ---
 
